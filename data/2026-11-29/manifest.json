@@ -1,0 +1,170 @@
+[
+  {
+    "date": "2026-11-29",
+    "league_name": "2. Bundesliga",
+    "home_team_name": "SpVgg Greuther F\u00fcrth",
+    "away_team_name": "Arminia Bielefeld",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "2. Bundesliga",
+    "home_team_name": "SpVgg Greuther F\u00fcrth",
+    "away_team_name": "Arminia Bielefeld",
+    "market": "O/U 1.5"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "2. Bundesliga",
+    "home_team_name": "SpVgg Greuther F\u00fcrth",
+    "away_team_name": "Arminia Bielefeld",
+    "market": "O/U 2.5"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "2. Bundesliga",
+    "home_team_name": "SpVgg Greuther F\u00fcrth",
+    "away_team_name": "Arminia Bielefeld",
+    "market": "O/U 3.5"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "Jupiler Pro League",
+    "home_team_name": "Union St. Gilloise",
+    "away_team_name": "Gent",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "Jupiler Pro League",
+    "home_team_name": "Union St. Gilloise",
+    "away_team_name": "Gent",
+    "market": "O/U 1.5"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "Jupiler Pro League",
+    "home_team_name": "Union St. Gilloise",
+    "away_team_name": "Gent",
+    "market": "O/U 2.5"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "Jupiler Pro League",
+    "home_team_name": "Union St. Gilloise",
+    "away_team_name": "Gent",
+    "market": "O/U 3.5"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "Jupiler Pro League",
+    "home_team_name": "Union St. Gilloise",
+    "away_team_name": "Gent",
+    "market": "O/U 4.5"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "Ligue 1",
+    "home_team_name": "Auxerre",
+    "away_team_name": "Marseille",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "Ligue 1",
+    "home_team_name": "Auxerre",
+    "away_team_name": "Marseille",
+    "market": "O/U 2.5"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "Ligue 1",
+    "home_team_name": "Auxerre",
+    "away_team_name": "Marseille",
+    "market": "O/U 3.5"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "Ligue 1",
+    "home_team_name": "Auxerre",
+    "away_team_name": "Marseille",
+    "market": "O/U 4.5"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "Premier League",
+    "home_team_name": "Sunderland",
+    "away_team_name": "Tottenham",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "Premier League",
+    "home_team_name": "Sunderland",
+    "away_team_name": "Tottenham",
+    "market": "O/U 1.5"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "Premier League",
+    "home_team_name": "Sunderland",
+    "away_team_name": "Tottenham",
+    "market": "O/U 2.5"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "Serie A",
+    "home_team_name": "Como",
+    "away_team_name": "Juventus",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "Serie A",
+    "home_team_name": "Como",
+    "away_team_name": "Juventus",
+    "market": "O/U 1.5"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "Serie A",
+    "home_team_name": "Como",
+    "away_team_name": "Juventus",
+    "market": "O/U 2.5"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "Serie A",
+    "home_team_name": "Udinese",
+    "away_team_name": "Fiorentina",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "Serie A",
+    "home_team_name": "Udinese",
+    "away_team_name": "Fiorentina",
+    "market": "O/U 1.5"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "Serie B",
+    "home_team_name": "Arezzo",
+    "away_team_name": "Pisa",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "Serie B",
+    "home_team_name": "Arezzo",
+    "away_team_name": "Pisa",
+    "market": "O/U 2.5"
+  },
+  {
+    "date": "2026-11-29",
+    "league_name": "Serie B",
+    "home_team_name": "Arezzo",
+    "away_team_name": "Pisa",
+    "market": "O/U 3.5"
+  }
+]
