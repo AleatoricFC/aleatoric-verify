@@ -1,0 +1,17 @@
+[
+  {
+    "date": "2026-12-04",
+    "fixture_id": 1552545,
+    "league_name": "Ligue 2",
+    "home_team_name": "Grenoble",
+    "away_team_name": "Guingamp",
+    "market": "H/D/A",
+    "outcome": "home",
+    "price": 3.6,
+    "size": 5.36,
+    "model_probability": 0.3405502146974398,
+    "predicted_proba_home": 0.34055018424987793,
+    "predicted_proba_draw": 0.27317458391189575,
+    "predicted_proba_away": 0.38627514243125916
+  }
+]
