@@ -1,7 +1,7 @@
 {
   "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEADovvXMEwlrLeMVInWM+fxFOjkIFe4ZgAURkpfEqWbWQ=\n-----END PUBLIC KEY-----",
-  "head": "5481dca47d312c578deba2fcaa1b8629d5e65e766ea27dce0a38b639f7c5f5e3",
-  "count": 53,
+  "head": "c91167692be370b59e755d7542b47b83ca38ec316fbc8c2f2e655bc103a28440",
+  "count": 54,
   "days": [
     {
       "date": "2026-08-15",
@@ -741,6 +741,17 @@
       "results_sha256": "0b3602d1d5c2f74f5897f30e1cab8a4da02228b39658d0d32d960c4c8287975a",
       "results_timestamp": "2026-12-06T09:31:26.338324+00:00",
       "results_signature": "8X3Wg48VXQ74F0rT029kG9ShKrtvkH854wWFl7ul5YB5uT2AQ+J7MVJUbPADjS8qmfjyIXk7in4y8XE7wsbxBg=="
+    },
+    {
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T10:01:59.543603+00:00",
+      "manifest_sha256": "199a7f8a1531702e60dcd7aca0dc6240704427d8cfe9728bd4a5ece98999ba4c",
+      "bets_sha256": "d7a08e500b60f3d5d38fd95506a97f0461abccf9fda0bae9ab654c62a6f1c86d",
+      "signature": "Y+b3yzb/eL4t7419mVVLKwFd4hrJAgs6P5iI5yLx18n394/1WduvWueRtuOPA3k1mlIPUg9EL+d0k4VBhcmRCQ==",
+      "bets_present": false,
+      "prev": "5481dca47d312c578deba2fcaa1b8629d5e65e766ea27dce0a38b639f7c5f5e3",
+      "chain": "c91167692be370b59e755d7542b47b83ca38ec316fbc8c2f2e655bc103a28440",
+      "results_present": false
     }
   ]
 }
