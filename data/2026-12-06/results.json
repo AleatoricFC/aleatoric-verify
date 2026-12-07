@@ -1,0 +1,173 @@
+[
+  {
+    "date": "2026-12-06",
+    "league_name": "Bundesliga",
+    "home_team_name": "SV Elversberg",
+    "away_team_name": "VfB Stuttgart",
+    "market": "H/D/A",
+    "outcome": "home",
+    "settled": "WON"
+  },
+  {
+    "date": "2026-12-06",
+    "league_name": "Championship",
+    "home_team_name": "Burnley",
+    "away_team_name": "Preston",
+    "market": "H/D/A",
+    "outcome": "home",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-06",
+    "league_name": "Championship",
+    "home_team_name": "Burnley",
+    "away_team_name": "Preston",
+    "market": "O/U 3.5",
+    "outcome": "under_3.5",
+    "settled": "WON"
+  },
+  {
+    "date": "2026-12-06",
+    "league_name": "La Liga",
+    "home_team_name": "Osasuna",
+    "away_team_name": "Elche",
+    "market": "H/D/A",
+    "outcome": "away",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-06",
+    "league_name": "La Liga",
+    "home_team_name": "Osasuna",
+    "away_team_name": "Elche",
+    "market": "O/U 1.5",
+    "outcome": "over_1.5",
+    "settled": "WON"
+  },
+  {
+    "date": "2026-12-06",
+    "league_name": "La Liga",
+    "home_team_name": "Osasuna",
+    "away_team_name": "Elche",
+    "market": "O/U 2.5",
+    "outcome": "over_2.5",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-06",
+    "league_name": "Ligue 1",
+    "home_team_name": "Rennes",
+    "away_team_name": "Stade Brestois 29",
+    "market": "H/D/A",
+    "outcome": "home",
+    "settled": "WON"
+  },
+  {
+    "date": "2026-12-06",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "AD Ceuta FC",
+    "away_team_name": "Albacete",
+    "market": "H/D/A",
+    "outcome": "home",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-06",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "AD Ceuta FC",
+    "away_team_name": "Albacete",
+    "market": "H/D/A",
+    "outcome": "draw",
+    "settled": "WON"
+  },
+  {
+    "date": "2026-12-06",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "AD Ceuta FC",
+    "away_team_name": "Albacete",
+    "market": "O/U 2.5",
+    "outcome": "under_2.5",
+    "settled": "WON"
+  },
+  {
+    "date": "2026-12-06",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "AD Ceuta FC",
+    "away_team_name": "Albacete",
+    "market": "O/U 3.5",
+    "outcome": "under_3.5",
+    "settled": "WON"
+  },
+  {
+    "date": "2026-12-06",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "Celta de Vigo II",
+    "away_team_name": "Mallorca",
+    "market": "H/D/A",
+    "outcome": "home",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-06",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "Celta de Vigo II",
+    "away_team_name": "Mallorca",
+    "market": "H/D/A",
+    "outcome": "draw",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-06",
+    "league_name": "Serie A",
+    "home_team_name": "AC Milan",
+    "away_team_name": "Parma",
+    "market": "H/D/A",
+    "outcome": "draw",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-06",
+    "league_name": "Serie A",
+    "home_team_name": "AC Milan",
+    "away_team_name": "Parma",
+    "market": "H/D/A",
+    "outcome": "away",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-06",
+    "league_name": "Serie B",
+    "home_team_name": "Cremonese",
+    "away_team_name": "Catanzaro",
+    "market": "H/D/A",
+    "outcome": "away",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-06",
+    "league_name": "Superliga",
+    "home_team_name": "AC Horsens",
+    "away_team_name": "FC Copenhagen",
+    "market": "H/D/A",
+    "outcome": "home",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-06",
+    "league_name": "Superliga",
+    "home_team_name": "AC Horsens",
+    "away_team_name": "FC Copenhagen",
+    "market": "O/U 1.5",
+    "outcome": "over_1.5",
+    "settled": "WON"
+  },
+  {
+    "date": "2026-12-06",
+    "league_name": "Superliga",
+    "home_team_name": "AC Horsens",
+    "away_team_name": "FC Copenhagen",
+    "market": "O/U 3.5",
+    "outcome": "over_3.5",
+    "settled": "WON"
+  }
+]
