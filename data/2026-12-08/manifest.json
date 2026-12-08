@@ -1,0 +1,44 @@
+[
+  {
+    "date": "2026-12-08",
+    "league_name": "Championship",
+    "home_team_name": "Swansea",
+    "away_team_name": "Bolton",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-08",
+    "league_name": "Championship",
+    "home_team_name": "Wrexham",
+    "away_team_name": "Charlton",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-08",
+    "league_name": "Championship",
+    "home_team_name": "Wrexham",
+    "away_team_name": "Charlton",
+    "market": "O/U 2.5"
+  },
+  {
+    "date": "2026-12-08",
+    "league_name": "Serie B",
+    "home_team_name": "Ascoli",
+    "away_team_name": "Juve Stabia",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-08",
+    "league_name": "Serie B",
+    "home_team_name": "Ascoli",
+    "away_team_name": "Juve Stabia",
+    "market": "O/U 1.5"
+  },
+  {
+    "date": "2026-12-08",
+    "league_name": "Serie B",
+    "home_team_name": "Benevento",
+    "away_team_name": "Padova",
+    "market": "H/D/A"
+  }
+]
