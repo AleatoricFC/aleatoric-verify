@@ -1,0 +1,74 @@
+[
+  {
+    "date": "2026-12-07",
+    "league_name": "La Liga",
+    "home_team_name": "Sevilla",
+    "away_team_name": "Malaga",
+    "market": "H/D/A",
+    "outcome": "draw",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-07",
+    "league_name": "La Liga",
+    "home_team_name": "Sevilla",
+    "away_team_name": "Malaga",
+    "market": "H/D/A",
+    "outcome": "away",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-07",
+    "league_name": "La Liga",
+    "home_team_name": "Sevilla",
+    "away_team_name": "Malaga",
+    "market": "O/U 2.5",
+    "outcome": "over_2.5",
+    "settled": "WON"
+  },
+  {
+    "date": "2026-12-07",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "Cordoba",
+    "away_team_name": "Las Palmas",
+    "market": "H/D/A",
+    "outcome": "draw",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-07",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "Cordoba",
+    "away_team_name": "Las Palmas",
+    "market": "H/D/A",
+    "outcome": "away",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-07",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "Cordoba",
+    "away_team_name": "Las Palmas",
+    "market": "O/U 2.5",
+    "outcome": "under_2.5",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-07",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "Cordoba",
+    "away_team_name": "Las Palmas",
+    "market": "O/U 3.5",
+    "outcome": "under_3.5",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-07",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "Cordoba",
+    "away_team_name": "Las Palmas",
+    "market": "O/U 4.5",
+    "outcome": "under_4.5",
+    "settled": "LOST"
+  }
+]
