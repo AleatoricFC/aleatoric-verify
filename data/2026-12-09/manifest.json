@@ -1,0 +1,37 @@
+[
+  {
+    "date": "2026-12-09",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "Castell\u00f3n",
+    "away_team_name": "Eibar",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-09",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "Castell\u00f3n",
+    "away_team_name": "Eibar",
+    "market": "O/U 2.5"
+  },
+  {
+    "date": "2026-12-09",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "Castell\u00f3n",
+    "away_team_name": "Eibar",
+    "market": "O/U 3.5"
+  },
+  {
+    "date": "2026-12-09",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "Castell\u00f3n",
+    "away_team_name": "Eibar",
+    "market": "O/U 4.5"
+  },
+  {
+    "date": "2026-12-09",
+    "league_name": "Serie B",
+    "home_team_name": "Palermo",
+    "away_team_name": "Cremonese",
+    "market": "H/D/A"
+  }
+]
