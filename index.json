@@ -790,7 +790,7 @@
       "manifest_sha256": "93702e5be17b3f485cde297dabdef51631cf1e86d036e6cb9de8528538caa9e4",
       "bets_sha256": "2fb375eea6c25830a8a78f21d48a9c095468bdecf78ff856d218326152832720",
       "signature": "sUhHlttePohDdxC1uUcGwRtsVgMvxHqe4BdMUKT+ISDOYC9i936hNYbZOd2p88JqXuMn62YXGy3cAhrgflwlDA==",
-      "bets_present": false,
+      "bets_present": true,
       "prev": "213f55d1b65904909eb4cf0e7c966856d3eb01c0d2c785e50330eee2a87ac8c8",
       "chain": "aad2440e54ff0b39e798065010e197f3f73c54331078046e98ff2fc58610b6b5",
       "results_present": false
