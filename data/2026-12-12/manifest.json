@@ -1,0 +1,142 @@
+[
+  {
+    "date": "2026-12-12",
+    "league_name": "2. Bundesliga",
+    "home_team_name": "Eintracht Braunschweig",
+    "away_team_name": "Karlsruher SC",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-12",
+    "league_name": "3. Liga",
+    "home_team_name": "SV Wehen",
+    "away_team_name": "Stuttgart II",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-12",
+    "league_name": "Bundesliga",
+    "home_team_name": "VfB Stuttgart",
+    "away_team_name": "Union Berlin",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-12",
+    "league_name": "Championship",
+    "home_team_name": "Stoke City",
+    "away_team_name": "West Brom",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-12",
+    "league_name": "Championship",
+    "home_team_name": "Stoke City",
+    "away_team_name": "West Brom",
+    "market": "O/U 1.5"
+  },
+  {
+    "date": "2026-12-12",
+    "league_name": "Championship",
+    "home_team_name": "Stoke City",
+    "away_team_name": "West Brom",
+    "market": "O/U 2.5"
+  },
+  {
+    "date": "2026-12-12",
+    "league_name": "La Liga",
+    "home_team_name": "Malaga",
+    "away_team_name": "Barcelona",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-12",
+    "league_name": "La Liga",
+    "home_team_name": "Malaga",
+    "away_team_name": "Barcelona",
+    "market": "O/U 2.5"
+  },
+  {
+    "date": "2026-12-12",
+    "league_name": "La Liga",
+    "home_team_name": "Malaga",
+    "away_team_name": "Barcelona",
+    "market": "O/U 3.5"
+  },
+  {
+    "date": "2026-12-12",
+    "league_name": "La Liga",
+    "home_team_name": "Malaga",
+    "away_team_name": "Barcelona",
+    "market": "O/U 4.5"
+  },
+  {
+    "date": "2026-12-12",
+    "league_name": "League One",
+    "home_team_name": "Mansfield Town",
+    "away_team_name": "Wycombe",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-12",
+    "league_name": "League One",
+    "home_team_name": "Mansfield Town",
+    "away_team_name": "Wycombe",
+    "market": "O/U 3.5"
+  },
+  {
+    "date": "2026-12-12",
+    "league_name": "League One",
+    "home_team_name": "Mansfield Town",
+    "away_team_name": "Wycombe",
+    "market": "O/U 4.5"
+  },
+  {
+    "date": "2026-12-12",
+    "league_name": "League Two",
+    "home_team_name": "Exeter City",
+    "away_team_name": "Rochdale",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-12",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "Cadiz",
+    "away_team_name": "Sabadell",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-12",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "Oviedo",
+    "away_team_name": "Real Sociedad II",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-12",
+    "league_name": "Serie A",
+    "home_team_name": "Cagliari",
+    "away_team_name": "Venezia",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-12",
+    "league_name": "Serie A",
+    "home_team_name": "Cagliari",
+    "away_team_name": "Venezia",
+    "market": "O/U 1.5"
+  },
+  {
+    "date": "2026-12-12",
+    "league_name": "Serie A",
+    "home_team_name": "Cagliari",
+    "away_team_name": "Venezia",
+    "market": "O/U 2.5"
+  },
+  {
+    "date": "2026-12-12",
+    "league_name": "Serie B",
+    "home_team_name": "Sampdoria",
+    "away_team_name": "Vicenza Virtus",
+    "market": "H/D/A"
+  }
+]
