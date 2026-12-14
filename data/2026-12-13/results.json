@@ -1,0 +1,209 @@
+[
+  {
+    "date": "2026-12-13",
+    "league_name": "3. Liga",
+    "home_team_name": "SG Sonnenhof Grossaspach",
+    "away_team_name": "Alemannia Aachen",
+    "market": "H/D/A",
+    "outcome": "away",
+    "settled": "WON"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "3. Liga",
+    "home_team_name": "SG Sonnenhof Grossaspach",
+    "away_team_name": "Alemannia Aachen",
+    "market": "O/U 2.5",
+    "outcome": "over_2.5",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "3. Liga",
+    "home_team_name": "SG Sonnenhof Grossaspach",
+    "away_team_name": "Alemannia Aachen",
+    "market": "O/U 4.5",
+    "outcome": "over_4.5",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "Bundesliga",
+    "home_team_name": "Werder Bremen",
+    "away_team_name": "Bayer Leverkusen",
+    "market": "H/D/A",
+    "outcome": "away",
+    "settled": "WON"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "Bundesliga",
+    "home_team_name": "Werder Bremen",
+    "away_team_name": "Bayer Leverkusen",
+    "market": "O/U 2.5",
+    "outcome": "over_2.5",
+    "settled": "WON"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "Bundesliga",
+    "home_team_name": "Werder Bremen",
+    "away_team_name": "Bayer Leverkusen",
+    "market": "O/U 4.5",
+    "outcome": "over_4.5",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "Jupiler Pro League",
+    "home_team_name": "KV Mechelen",
+    "away_team_name": "Union St. Gilloise",
+    "market": "H/D/A",
+    "outcome": "home",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "Jupiler Pro League",
+    "home_team_name": "KV Mechelen",
+    "away_team_name": "Union St. Gilloise",
+    "market": "H/D/A",
+    "outcome": "draw",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "Jupiler Pro League",
+    "home_team_name": "KV Mechelen",
+    "away_team_name": "Union St. Gilloise",
+    "market": "O/U 3.5",
+    "outcome": "under_3.5",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "Jupiler Pro League",
+    "home_team_name": "KV Mechelen",
+    "away_team_name": "Union St. Gilloise",
+    "market": "O/U 4.5",
+    "outcome": "under_4.5",
+    "settled": "WON"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "La Liga",
+    "home_team_name": "Real Madrid",
+    "away_team_name": "Osasuna",
+    "market": "H/D/A",
+    "outcome": "draw",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "La Liga",
+    "home_team_name": "Real Madrid",
+    "away_team_name": "Osasuna",
+    "market": "O/U 2.5",
+    "outcome": "under_2.5",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "La Liga",
+    "home_team_name": "Real Madrid",
+    "away_team_name": "Osasuna",
+    "market": "O/U 4.5",
+    "outcome": "under_4.5",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "Ligue 1",
+    "home_team_name": "Lorient",
+    "away_team_name": "Lille",
+    "market": "H/D/A",
+    "outcome": "away",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "Ligue 1",
+    "home_team_name": "Lorient",
+    "away_team_name": "Lille",
+    "market": "O/U 1.5",
+    "outcome": "over_1.5",
+    "settled": "WON"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "Ligue 1",
+    "home_team_name": "Lorient",
+    "away_team_name": "Lille",
+    "market": "O/U 2.5",
+    "outcome": "over_2.5",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "Valladolid",
+    "away_team_name": "Tenerife",
+    "market": "H/D/A",
+    "outcome": "draw",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "Valladolid",
+    "away_team_name": "Tenerife",
+    "market": "H/D/A",
+    "outcome": "away",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "Valladolid",
+    "away_team_name": "Tenerife",
+    "market": "O/U 2.5",
+    "outcome": "under_2.5",
+    "settled": "LOST"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "Valladolid",
+    "away_team_name": "Tenerife",
+    "market": "O/U 3.5",
+    "outcome": "under_3.5",
+    "settled": "WON"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "Premiership",
+    "home_team_name": "ST Johnstone",
+    "away_team_name": "Rangers",
+    "market": "H/D/A",
+    "outcome": "away",
+    "settled": "WON"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "Premiership",
+    "home_team_name": "ST Johnstone",
+    "away_team_name": "Rangers",
+    "market": "O/U 1.5",
+    "outcome": "over_1.5",
+    "settled": "WON"
+  },
+  {
+    "date": "2026-12-13",
+    "league_name": "Premiership",
+    "home_team_name": "ST Johnstone",
+    "away_team_name": "Rangers",
+    "market": "O/U 3.5",
+    "outcome": "over_3.5",
+    "settled": "WON"
+  }
+]

@@ -835,7 +835,10 @@
       "bets_present": true,
       "prev": "ede92fe9617b9b03f0f06aefca7255fc9ced322815e22ad9533bfc679ac2579f",
       "chain": "0e952758b8956aea4008ac1847dbde3cae943d6de58df7a4475cfe31034f0593",
-      "results_present": false
+      "results_present": true,
+      "results_sha256": "eb72e73a0a9bfa6da9a6f91b8ca005559c29f1fea7355eb044502ded8697a53d",
+      "results_timestamp": "2026-12-14T09:31:18.894833+00:00",
+      "results_signature": "xJ5McaHGv7A1SFE7z7qbdmn9a2saFVChlRbbwE6WkA/K70c4k8xeVJHQDuVTpAP0hPJF1sIBFOOI25ZkeJrhCA=="
     }
   ]
 }
