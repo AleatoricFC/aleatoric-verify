@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-17",
+    "fixture_id": 1563913,
+    "league_name": "League Two",
+    "home_team_name": "Crewe",
+    "away_team_name": "Salford City",
+    "market": "H/D/A",
+    "outcome": "home",
+    "price": 3.3,
+    "size": 5.62,
+    "model_probability": 0.35675396661484043,
+    "predicted_proba_home": 0.356753945350647,
+    "predicted_proba_draw": 0.2730245292186737,
+    "predicted_proba_away": 0.37022146582603455
+  },
+  {
+    "date": "2026-12-17",
+    "fixture_id": 1563913,
+    "league_name": "League Two",
+    "home_team_name": "Crewe",
+    "away_team_name": "Salford City",
+    "market": "H/D/A",
+    "outcome": "draw",
+    "price": 3.9,
+    "size": 3.17,
+    "model_probability": 0.27302454549220473,
+    "predicted_proba_home": 0.356753945350647,
+    "predicted_proba_draw": 0.2730245292186737,
+    "predicted_proba_away": 0.37022146582603455
+  },
+  {
+    "date": "2026-12-17",
+    "fixture_id": 1563913,
+    "league_name": "League Two",
+    "home_team_name": "Crewe",
+    "away_team_name": "Salford City",
+    "market": "O/U 2.5",
+    "outcome": "under_2.5",
+    "price": 2.22,
+    "size": 3.43,
+    "model_probability": 0.5098445415496826,
+    "predicted_proba_home": 0.356753945350647,
+    "predicted_proba_draw": 0.2730245292186737,
+    "predicted_proba_away": 0.37022146582603455
+  },
+  {
+    "date": "2026-12-17",
+    "fixture_id": 1563913,
+    "league_name": "League Two",
+    "home_team_name": "Crewe",
+    "away_team_name": "Salford City",
+    "market": "O/U 3.5",
+    "outcome": "under_3.5",
+    "price": 1.48,
+    "size": 4.98,
+    "model_probability": 0.7285123467445374,
+    "predicted_proba_home": 0.356753945350647,
+    "predicted_proba_draw": 0.2730245292186737,
+    "predicted_proba_away": 0.37022146582603455
+  }
+]
