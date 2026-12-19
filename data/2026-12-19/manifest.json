@@ -1,0 +1,163 @@
+[
+  {
+    "date": "2026-12-19",
+    "league_name": "2. Bundesliga",
+    "home_team_name": "Karlsruher SC",
+    "away_team_name": "Dynamo Dresden",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "Championship",
+    "home_team_name": "Bristol City",
+    "away_team_name": "Cardiff",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "Championship",
+    "home_team_name": "Bristol City",
+    "away_team_name": "Cardiff",
+    "market": "O/U 3.5"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "Championship",
+    "home_team_name": "Bristol City",
+    "away_team_name": "Cardiff",
+    "market": "O/U 4.5"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "Championship",
+    "home_team_name": "Middlesbrough",
+    "away_team_name": "Portsmouth",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "Championship",
+    "home_team_name": "Middlesbrough",
+    "away_team_name": "Portsmouth",
+    "market": "O/U 1.5"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "League One",
+    "home_team_name": "Barnsley",
+    "away_team_name": "Huddersfield",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "League One",
+    "home_team_name": "Barnsley",
+    "away_team_name": "Huddersfield",
+    "market": "O/U 2.5"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "League One",
+    "home_team_name": "Barnsley",
+    "away_team_name": "Huddersfield",
+    "market": "O/U 3.5"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "League One",
+    "home_team_name": "Barnsley",
+    "away_team_name": "Huddersfield",
+    "market": "O/U 4.5"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "League One",
+    "home_team_name": "Bromley",
+    "away_team_name": "Bradford",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "League Two",
+    "home_team_name": "Port Vale",
+    "away_team_name": "Rotherham",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "League Two",
+    "home_team_name": "Port Vale",
+    "away_team_name": "Rotherham",
+    "market": "O/U 2.5"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "Premier League",
+    "home_team_name": "Liverpool",
+    "away_team_name": "Tottenham",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "AD Ceuta FC",
+    "away_team_name": "Eibar",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "Sabadell",
+    "away_team_name": "Las Palmas",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "Sabadell",
+    "away_team_name": "Las Palmas",
+    "market": "O/U 2.5"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "Sabadell",
+    "away_team_name": "Las Palmas",
+    "market": "O/U 3.5"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "Serie A",
+    "home_team_name": "AS Roma",
+    "away_team_name": "Juventus",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "Serie B",
+    "home_team_name": "Ascoli",
+    "away_team_name": "Modena",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "Serie B",
+    "home_team_name": "Ascoli",
+    "away_team_name": "Modena",
+    "market": "O/U 3.5"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "Serie B",
+    "home_team_name": "Empoli",
+    "away_team_name": "Sampdoria",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-19",
+    "league_name": "Serie B",
+    "home_team_name": "Padova",
+    "away_team_name": "Cesena",
+    "market": "H/D/A"
+  }
+]
