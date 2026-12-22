@@ -916,7 +916,7 @@
       "manifest_sha256": "71f0657b5ddf511070f8e3572778424a611e4f5708f28e7f839bf1dde060424d",
       "bets_sha256": "ac12742055e5d554af2211268e3ed446cc04daf70e1eab99b6f4b6d3b57ae045",
       "signature": "P7gse5pd3znP6a9sPrrQoH4IEgBsY54rZARXC5l8GpU892DXCxBqihTZVGnu66Bwkp9pWwVmoenQ5YeIzgHABQ==",
-      "bets_present": false,
+      "bets_present": true,
       "prev": "f69c7aa24920debc1bac0c7b7a64b9b82dda43fe0c3d4d670dadc2bc8e40eaa7",
       "chain": "19705f88da0c0cbb8cbaa4eaedc4f6277dba144e1408b5745816a433f36c0b77",
       "results_present": false

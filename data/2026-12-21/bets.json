@@ -1,0 +1,32 @@
+[
+  {
+    "date": "2026-12-21",
+    "fixture_id": 1557521,
+    "league_name": "Premier League",
+    "home_team_name": "Chelsea",
+    "away_team_name": "Aston Villa",
+    "market": "H/D/A",
+    "outcome": "away",
+    "price": 3.7,
+    "size": 6.41,
+    "model_probability": 0.3503630637689753,
+    "predicted_proba_home": 0.40832963585853577,
+    "predicted_proba_draw": 0.24130737781524658,
+    "predicted_proba_away": 0.3503631055355072
+  },
+  {
+    "date": "2026-12-21",
+    "fixture_id": 1570494,
+    "league_name": "La Liga",
+    "home_team_name": "Athletic Club",
+    "away_team_name": "Real Betis",
+    "market": "H/D/A",
+    "outcome": "away",
+    "price": 3.95,
+    "size": 5.47,
+    "model_probability": 0.3221844126747023,
+    "predicted_proba_home": 0.43322354555130005,
+    "predicted_proba_draw": 0.24459198117256165,
+    "predicted_proba_away": 0.32218438386917114
+  }
+]
