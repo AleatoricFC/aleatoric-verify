@@ -1,0 +1,20 @@
+[
+  {
+    "date": "2026-12-21",
+    "league_name": "Premier League",
+    "home_team_name": "Chelsea",
+    "away_team_name": "Aston Villa",
+    "market": "H/D/A",
+    "outcome": "away",
+    "settled": "WON"
+  },
+  {
+    "date": "2026-12-21",
+    "league_name": "La Liga",
+    "home_team_name": "Athletic Club",
+    "away_team_name": "Real Betis",
+    "market": "H/D/A",
+    "outcome": "away",
+    "settled": "LOST"
+  }
+]
