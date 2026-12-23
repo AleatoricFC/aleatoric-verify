@@ -1,0 +1,32 @@
+[
+  {
+    "date": "2026-12-22",
+    "fixture_id": 1564324,
+    "league_name": "League One",
+    "home_team_name": "Mansfield Town",
+    "away_team_name": "Leyton Orient",
+    "market": "H/D/A",
+    "outcome": "home",
+    "price": 2.16,
+    "size": 7.81,
+    "model_probability": 0.5353421845828185,
+    "predicted_proba_home": 0.5353422164916992,
+    "predicted_proba_draw": 0.24204102158546448,
+    "predicted_proba_away": 0.22261682152748108
+  },
+  {
+    "date": "2026-12-22",
+    "fixture_id": 1564324,
+    "league_name": "League One",
+    "home_team_name": "Mansfield Town",
+    "away_team_name": "Leyton Orient",
+    "market": "O/U 3.5",
+    "outcome": "under_3.5",
+    "price": 1.53,
+    "size": 2.1,
+    "model_probability": 0.6725318729877472,
+    "predicted_proba_home": 0.5353422164916992,
+    "predicted_proba_draw": 0.24204102158546448,
+    "predicted_proba_away": 0.22261682152748108
+  }
+]
