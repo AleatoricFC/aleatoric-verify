@@ -1,0 +1,30 @@
+[
+  {
+    "date": "2026-12-27",
+    "league_name": "Premier League",
+    "home_team_name": "Coventry",
+    "away_team_name": "Chelsea",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-27",
+    "league_name": "Serie B",
+    "home_team_name": "Sudtirol",
+    "away_team_name": "Carrarese",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2026-12-27",
+    "league_name": "Serie B",
+    "home_team_name": "Sudtirol",
+    "away_team_name": "Carrarese",
+    "market": "O/U 1.5"
+  },
+  {
+    "date": "2026-12-27",
+    "league_name": "Serie B",
+    "home_team_name": "Sudtirol",
+    "away_team_name": "Carrarese",
+    "market": "O/U 2.5"
+  }
+]
