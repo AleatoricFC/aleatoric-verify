@@ -1,0 +1,37 @@
+[
+  {
+    "date": "2027-01-01",
+    "league_name": "Championship",
+    "home_team_name": "West Brom",
+    "away_team_name": "Stoke City",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2027-01-01",
+    "league_name": "Championship",
+    "home_team_name": "West Brom",
+    "away_team_name": "Stoke City",
+    "market": "O/U 1.5"
+  },
+  {
+    "date": "2027-01-01",
+    "league_name": "League Two",
+    "home_team_name": "Swindon Town",
+    "away_team_name": "Crawley Town",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2027-01-01",
+    "league_name": "League Two",
+    "home_team_name": "Swindon Town",
+    "away_team_name": "Crawley Town",
+    "market": "O/U 2.5"
+  },
+  {
+    "date": "2027-01-01",
+    "league_name": "League Two",
+    "home_team_name": "Swindon Town",
+    "away_team_name": "Crawley Town",
+    "market": "O/U 3.5"
+  }
+]
