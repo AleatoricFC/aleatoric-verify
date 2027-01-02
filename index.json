@@ -989,7 +989,10 @@
       "bets_present": true,
       "prev": "b080187685eec4cc20bff34115e1a77a892fe25137ad873fed12040a2bc3d940",
       "chain": "4c4d3c009ee1b77ddb9d2a04500b939470b6ab00fe590263cee58f8122a934ff",
-      "results_present": false
+      "results_present": true,
+      "results_sha256": "d397a588ebff014d04970d075c6b26c312af82f002b6d4d619243395d8537f2d",
+      "results_timestamp": "2027-01-02T09:30:15.552025+00:00",
+      "results_signature": "ysvt/NkqqqrHlcXBeIc+UxkA1qpRKvw4RtIxMub3f4tBDIx5n0P8w59vCkq2GMyTXp3yVg4QEclYzkmLKxa6Bw=="
     }
   ]
 }

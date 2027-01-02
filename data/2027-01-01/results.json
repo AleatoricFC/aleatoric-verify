@@ -1,0 +1,20 @@
+[
+  {
+    "date": "2027-01-01",
+    "league_name": "Championship",
+    "home_team_name": "West Brom",
+    "away_team_name": "Stoke City",
+    "market": "H/D/A",
+    "outcome": "home",
+    "settled": "WON"
+  },
+  {
+    "date": "2027-01-01",
+    "league_name": "Championship",
+    "home_team_name": "West Brom",
+    "away_team_name": "Stoke City",
+    "market": "O/U 1.5",
+    "outcome": "over_1.5",
+    "settled": "LOST"
+  }
+]
