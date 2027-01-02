@@ -1,0 +1,44 @@
+[
+  {
+    "date": "2027-01-02",
+    "league_name": "La Liga",
+    "home_team_name": "Levante",
+    "away_team_name": "Valencia",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2027-01-02",
+    "league_name": "Ligue 1",
+    "home_team_name": "Lorient",
+    "away_team_name": "Auxerre",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2027-01-02",
+    "league_name": "Ligue 1",
+    "home_team_name": "Lorient",
+    "away_team_name": "Auxerre",
+    "market": "O/U 1.5"
+  },
+  {
+    "date": "2027-01-02",
+    "league_name": "Ligue 1",
+    "home_team_name": "Lorient",
+    "away_team_name": "Auxerre",
+    "market": "O/U 2.5"
+  },
+  {
+    "date": "2027-01-02",
+    "league_name": "Ligue 2",
+    "home_team_name": "Dijon",
+    "away_team_name": "Nantes",
+    "market": "H/D/A"
+  },
+  {
+    "date": "2027-01-02",
+    "league_name": "Segunda Divisi\u00f3n",
+    "home_team_name": "Granada CF",
+    "away_team_name": "Almeria",
+    "market": "H/D/A"
+  }
+]
